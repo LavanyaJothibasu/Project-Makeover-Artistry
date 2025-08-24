@@ -1,0 +1,404 @@
+/* nav bar */
+body {
+      font-family: 'Roboto', sans-serif;
+    }
+    .navbar-custom {
+      background-color: #583150;
+    }
+    .navbar-nav .nav-link {
+      color: white;
+      margin: 0 10px;
+    }
+    .navbar-nav .nav-link:hover {
+      transition: calc(0.3s ease-in-out);
+    }
+    .search-box {
+      background-color: #eee;
+      border-radius: 10px;
+    }
+    .search-box input {
+      border: none;
+      background: transparent;
+      outline: none;
+    }
+    .search-box .btn {
+      color: #333;
+    }
+    @media (max-width: 991.98px) {
+  .navbar-nav {
+    margin-top: 1rem;
+  }
+  .search-box {
+    margin-top: 1rem;
+    width: 100%;
+    justify-content: center;
+  }
+  .navbar-brand {
+    margin-left: 0 !important;
+  }
+  .bi-person-circle {
+    margin-top: 1rem;
+  }
+}
+
+    /* banner section */
+
+    .banner-section {
+  position: relative;
+  background-color: #E877CF;
+  padding: 50px 20px;
+  font-family: 'Roboto', sans-serif;
+  overflow: hidden;
+}
+
+.banner-section .text-content {
+  z-index: 2;
+  position: relative;
+}
+
+.request-btn {
+  background-color: #583150;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.request-btn:hover {
+  background-color: #421f3c;
+}
+
+.banner-image {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  max-width: 50%;
+  overflow: hidden;
+}
+
+.banner-image img {
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0 10px 10px 0;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banner-image {
+    position: relative;
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .banner-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .banner-section {
+    flex-direction: column;
+  }
+}
+
+/* Service Section */
+
+.services-section {
+  background-color: #f7e8f0;
+  padding: 70px;
+}
+
+.blue-bg {
+  background-color: #a3e3f5;
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.service-card{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.service-card h6 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.service-card .line {
+  width: 40px;
+  height: 2px;
+  background-color: #000;
+  margin: 0 auto 10px;
+}
+
+.service-img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+  display: block;
+}
+
+img.service-img {
+  display: block;
+  width: 100%;
+  height: 250px;
+}
+
+/*why-choose-us-section */
+.why-choose-us-section {
+  background-color: #E877CF;
+  font-family: 'Roboto', sans-serif;
+  border-radius: 10px;
+  color: #000;
+}
+
+.why-choose-us-section ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.why-choose-us-section li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* bridal-packages-section */
+.bridal-packages-section {
+  background-color: #F3DCEC;
+  font-family: 'Roboto', sans-serif;
+  position: relative;
+}
+
+.package-cards {
+  background-color: #79d8f5;
+  border-radius: 6px;
+}
+
+.cards-outer {
+  padding: 10px;
+  background-color: azure;
+}
+.btn-request {
+  background-color: #e5e5e5;
+  color: #000;
+  border: none;
+  padding: 6px 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.side-img {
+  position: absolute;
+  top: 0;
+  width: 300px;
+  height: auto;
+}
+
+.left-img {
+  left: -60px;
+}
+
+.right-img {
+  right: -60px;
+}
+
+
+/* reviews-section */
+.reviews-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background-color: #F3DCEC;
+  padding: 30px 0;
+}
+
+.review-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.rating-value {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.stars {
+  color: orange;
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  background-color: #6a63e2;
+  color: white;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* footer */
+.bg-purple {
+  background-color: #4b2740;
+}
+
+footer ul li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Services Page */
+.services-section {
+  background-color: #f2d5ef; /* Light pink background */
+}
+
+.card {
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.book-btn {
+  background-color: #741b47;
+  border: none;
+  color: #fff;
+}
+
+.book-btn:hover {
+  background-color: #5c1436;
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Portfolio Page */
+.portfolio-img {
+  width: 100%;
+  height: 300px; /* Fixed height */
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.contact-section {
+  margin: 20px;
+  padding: 20px;
+}
+
+.reach-us-section img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+} 
+
+/* bridal packages page */
+  .tab-btn {
+      border: none;
+      background: none;
+      font-weight: 500;
+      color: black;
+      padding: 10px 15px;
+    }
+    .tab-btn.active {
+      border-bottom: 2px solid #c7008d;
+      color: #c7008d;
+    }
+    .package-card {
+      background-color: white;
+      padding: 20px 0;
+    }
+    
+.package-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+
+}
+
+.package-meta .duration,
+.package-meta .price {
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.book-btn {
+  background-color: #8e007f;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+  .book-btn:hover {
+      background-color: #7a0052;
+    }
+
+.schedule-service{ 
+    background-color: #f7e8f0;
+  padding: 30px;
+    }
+
+/* check next availabilty page */
+ .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .line-title {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+      font-weight: 500;
+    }
+    .time-slots button {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    .btn-purple {
+      background-color: #6c63ff;
+      color: white;
+    }
+    .check-next{
+  background-color: #f7e8f0;
+  padding: 30px;
+    }
